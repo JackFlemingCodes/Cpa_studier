@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REG Mind Map · CPA Studier</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="logo"><div class="logo-mark">C</div>CPA Studier</div>
+    <nav class="nav">
+      <div class="nav-label">Study</div>
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="reg-mindmap.html" class="active">🧠 REG Mind Map <span class="tag">REG</span></a>
+      <div class="nav-label">Core sections</div>
+      <a href="index.html#sections">AUD · FAR · REG</a>
+      <div class="nav-label">Discipline</div>
+      <a href="index.html#sections">BAR · ISC · TCP</a>
+    </nav>
+    <div class="sidebar-foot">Your progress is saved in this browser.</div>
+  </aside>
+
+  <main class="main">
+    <div class="page-head">
+      <div>
+        <h1>REG Study Sheet: Mind Map</h1>
+        <p id="meta"></p>
+      </div>
+      <div class="mm-toolbar">
+        <input type="text" id="search" placeholder="Search topics, e.g. basis, DRD…">
+        <button class="btn" id="expandAll">Expand all</button>
+        <button class="btn" id="collapseAll">Collapse all</button>
+        <button class="btn" id="trapMode">⚠️ Trap mode</button>
+        <button class="btn" id="zoomOut" title="Zoom out">−</button>
+        <button class="btn" id="zoomIn" title="Zoom in">+</button>
+        <button class="btn" id="quiz">🃏 Quiz me</button>
+        <button class="btn primary" id="sheetBtn">📄 Study sheet / print</button>
+      </div>
+    </div>
+
+    <div class="mm-wrap" id="mmWrap">
+      <div>
+        <div class="mm-stage" id="stage"><svg id="map"></svg></div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <aside class="panel" id="panel"></aside>
+    </div>
+
+    <section class="sheet" id="sheet"></section>
+  </main>
+</div>
+
+<div class="modal" id="modal">
+  <div class="flash">
+    <div class="row between"><span class="badge" id="fTopic"></span><span class="small muted" id="fCount"></span></div>
+    <div class="q" id="fQ"></div>
+    <div class="a" id="fA"></div>
+    <div class="row" style="margin-top:18px">
+      <button class="btn" id="fShow">Show answer</button>
+      <button class="btn primary" id="fNext">Next card →</button>
+      <button class="btn" id="fClose" style="margin-left:auto">Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/reg-data.js"></script>
+<script src="js/mindmap.js"></script>
+</body>
+</html>
