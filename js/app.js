@@ -112,5 +112,15 @@
     }).join("");
   }
 
+  // Practice stats
+  try {
+    const p = JSON.parse(localStorage.getItem("cpaStudier.regPractice")) || {};
+    const h = Object.values(p.history || {});
+    const right = h.filter(x => x.last).length;
+    $("practiceStat").textContent = h.length
+      ? `Practice: ${h.length}/${window.REG_MCQ.length} questions attempted · ${Math.round(right / h.length * 100)}% correct on your latest try`
+      : `Practice: ${window.REG_MCQ.length} multiple-choice questions ready.`;
+  } catch (e) { /* ignore */ }
+
   renderCountdown(); renderLog(); renderSections(); renderReg();
 })();

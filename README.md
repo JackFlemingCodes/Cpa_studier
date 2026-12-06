@@ -7,6 +7,7 @@ A free, static CPA exam study site, inspired by the dashboard layout of commerci
 | Page | What it does |
 | --- | --- |
 | `index.html`: Dashboard | Exam countdown, a study-hours log, progress cards for all six sections (AUD, FAR, REG + BAR/ISC/TCP), and REG mastery by blueprint area. |
+| `practice.html`: REG practice | 40 multiple-choice questions across all five areas. Study mode explains each answer right away, and exam mode scores you at the end. Every explanation calls out the trap answer. Includes a "missed questions only" retry, per-area scores, and a searchable **Common questions** tab (exam-format FAQ plus topic Q&A). |
 | `reg-mindmap.html`: REG mind map | An interactive mind map of the five REG blueprint areas for visual learners. Click a topic for key rules, a worked example, commonly asked questions and **exam traps**. |
 
 Mind map features:
@@ -29,6 +30,6 @@ To host it free on GitHub Pages: **Settings → Pages → Deploy from branch →
 
 ## Editing content
 
-All REG content lives in `js/reg-data.js` (areas → topics → `key`, `example`, `questions`, `traps`). Add a topic to an area's `topics` array and it appears on the map automatically.
+All REG content lives in `js/reg-data.js` and practice questions in `js/reg-mcq.js` (areas → topics → `key`, `example`, `questions`, `traps`). Add a topic to an area's `topics` array and it appears on the map automatically.
 
 > **Note:** Tax dollar amounts and phase-outs change every year, and new law becomes testable six months after it takes effect. Check figures against the current [AICPA CPA Exam Blueprints](https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam) for your testing window. This project is not affiliated with Becker, the AICPA or NASBA.

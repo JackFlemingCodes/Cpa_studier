@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REG Practice · CPA Studier</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="logo"><div class="logo-mark">C</div>CPA Studier</div>
+    <nav class="nav">
+      <div class="nav-label">Study</div>
+      <a href="index.html">🏠 Dashboard</a>
+      <a href="reg-mindmap.html">🧠 REG Mind Map <span class="tag">REG</span></a>
+      <a href="practice.html" class="active">✍️ REG Practice <span class="tag">MCQ</span></a>
+      <div class="nav-label">Core sections</div>
+      <a href="index.html#sections">AUD · FAR · REG</a>
+      <div class="nav-label">Discipline</div>
+      <a href="index.html#sections">BAR · ISC · TCP</a>
+    </nav>
+    <div class="sidebar-foot">Your progress is saved in this browser.</div>
+  </aside>
+
+  <main class="main">
+    <div class="page-head">
+      <div>
+        <h1>REG Practice</h1>
+        <p>Multiple-choice questions with full explanations, plus the questions candidates ask most often.</p>
+      </div>
+      <div class="tabs">
+        <button class="tab on" data-tab="mcq">✍️ Practice MCQs</button>
+        <button class="tab" data-tab="faq">❓ Common questions</button>
+      </div>
+    </div>
+
+    <!-- ===== MCQ tab ===== -->
+    <section id="tab-mcq">
+      <div class="card" id="setup">
+        <h2>Build a quiz</h2>
+        <div class="row" style="gap:16px;align-items:flex-end">
+          <label class="field">Area<select id="area"></select></label>
+          <label class="field">Questions<select id="count"><option>5</option><option selected>10</option><option>20</option><option value="all">All</option></select></label>
+          <label class="field">Mode<select id="mode">
+            <option value="study">Study: see the answer after each question</option>
+            <option value="exam">Exam: score at the end</option>
+          </select></label>
+          <label class="field check"><input type="checkbox" id="missedOnly"> Only questions I've missed</label>
+          <button class="btn primary" id="start">Start ▶</button>
+        </div>
+        <div class="small muted" id="bankInfo" style="margin-top:10px"></div>
+        <div class="grid stats" id="stats" style="margin-top:16px"></div>
+      </div>
+
+      <div class="card" id="quiz" hidden>
+        <div class="row between">
+          <span class="badge" id="qTopic"></span>
+          <span class="small muted" id="qCount"></span>
+        </div>
+        <div class="progress" style="margin:12px 0 4px"><span id="qBar"></span></div>
+        <div class="mcq-q" id="qText"></div>
+        <div id="choices"></div>
+        <div id="feedback"></div>
+        <div class="row" style="margin-top:16px">
+          <button class="btn" id="quit">End quiz</button>
+          <button class="btn primary" id="next" style="margin-left:auto">Next →</button>
+        </div>
+      </div>
+
+      <div class="card" id="results" hidden></div>
+    </section>
+
+    <!-- ===== FAQ tab ===== -->
+    <section id="tab-faq" hidden>
+      <div class="row" style="margin-bottom:14px">
+        <input type="text" id="faqSearch" placeholder="Search questions, e.g. basis, alimony, Tax Court…" style="flex:1;min-width:240px">
+        <select id="faqArea"></select>
+        <button class="btn" id="expandFaq">Expand all</button>
+      </div>
+      <div id="faqList"></div>
+    </section>
+  </main>
+</div>
+
+<script src="js/reg-data.js"></script>
+<script src="js/reg-mcq.js"></script>
+<script src="js/practice.js"></script>
+</body>
+</html>

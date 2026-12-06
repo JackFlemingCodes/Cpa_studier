@@ -14,6 +14,7 @@
       <div class="nav-label">Study</div>
       <a href="index.html" class="active">🏠 Dashboard</a>
       <a href="reg-mindmap.html">🧠 REG Mind Map <span class="tag">REG</span></a>
+      <a href="practice.html">✍️ REG Practice <span class="tag">MCQ</span></a>
       <div class="nav-label">Core sections</div>
       <a href="#sections">AUD · FAR · REG</a>
       <div class="nav-label">Discipline</div>
@@ -28,7 +29,7 @@
         <h1 id="greeting">Welcome back</h1>
         <p>Pass all three Core sections (AUD, FAR, REG) plus one Discipline section (BAR, ISC or TCP).</p>
       </div>
-      <a class="btn primary" href="reg-mindmap.html">Continue REG study →</a>
+      <div class="row"><a class="btn" href="practice.html">✍️ Practice questions</a><a class="btn primary" href="reg-mindmap.html">Continue REG study →</a></div>
     </div>
 
     <div class="grid grid-2" style="margin-bottom:18px">
@@ -63,7 +64,8 @@
       <div class="card">
         <h2>🧠 REG mind map progress</h2>
         <div id="regAreas"></div>
-        <a class="btn" href="reg-mindmap.html" style="margin-top:10px">Open mind map</a>
+        <div class="row" style="margin-top:10px"><a class="btn" href="reg-mindmap.html">Open mind map</a><a class="btn" href="practice.html">✍️ Practice MCQs</a></div>
+        <div class="small muted" id="practiceStat" style="margin-top:10px"></div>
       </div>
       <div class="card">
         <h2>💡 Study tips for visual learners</h2>
@@ -80,6 +82,7 @@
 </div>
 
 <script src="js/reg-data.js"></script>
+<script src="js/reg-mcq.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
