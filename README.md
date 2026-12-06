@@ -7,7 +7,7 @@ A free, static CPA exam study site, inspired by the dashboard layout of commerci
 | Page | What it does |
 | --- | --- |
 | `index.html`: Dashboard | Exam countdown, a study-hours log, progress cards for all six sections (AUD, FAR, REG + BAR/ISC/TCP), and REG mastery by blueprint area. |
-| `practice.html`: REG practice | 40 multiple-choice questions across all five areas. Study mode explains each answer right away, and exam mode scores you at the end. Every explanation calls out the trap answer. Includes a "missed questions only" retry, per-area scores, and a searchable **Common questions** tab (exam-format FAQ plus topic Q&A). |
+| `practice.html`: REG practice | 80 multiple-choice questions, 16 per area. Study mode explains each answer right away. Timed exam mode adds a question navigator and flags for review, and scores you at the end. Keyboard shortcuts work in both modes. Every explanation calls out the trap answer. Includes a "missed questions only" retry, per-area scores, and a searchable **Common questions** tab (exam-format FAQ plus topic Q&A). |
 | `reg-mindmap.html`: REG mind map | An interactive mind map of the five REG blueprint areas for visual learners. Click a topic for key rules, a worked example, commonly asked questions and **exam traps**. |
 
 Mind map features:
