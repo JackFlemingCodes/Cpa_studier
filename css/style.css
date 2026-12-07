@@ -295,3 +295,30 @@ kbd { font-family: inherit; font-size: 11px; background: #fff; border: 1px solid
   .q-stem { font-size: 17px; }
   .kbd-hint { display: none; }
 }
+
+/* ---------- Mind map connections ---------- */
+.xlink { fill: none; stroke-width: 2; stroke-dasharray: 6 5; opacity: .22; transition: opacity .18s, stroke-width .18s; pointer-events: stroke; cursor: help; }
+.xlink.hot { opacity: .95; stroke-width: 3.2; stroke-dasharray: none; }
+.xlink.off { opacity: 0; pointer-events: none; }
+#map.focusing .tree-links .link { opacity: .12; }
+.node { transition: opacity .18s; }
+.node.fade { opacity: .22; }
+.node.linked rect { stroke-width: 3; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .15)); }
+.node.linked .web-dot { stroke-width: 5; }
+.node.linked text { font-weight: 700; }
+.node.topic.selected .web-dot { stroke: var(--ink); stroke-width: 5; }
+.node.selected .web-arc { stroke-width: 16; }
+.theme-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 10px; }
+.tchip { border: 1.5px solid var(--line); background: #fff; border-radius: 99px; padding: 4px 12px; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; color: var(--ink); }
+.tchip i { width: 16px; height: 0; border-top: 3px dashed var(--tc); }
+.tchip:hover { border-color: #c4c9dc; }
+.tchip.on { border-color: var(--tc, var(--ink)); background: color-mix(in srgb, var(--tc, #1d2030) 12%, #fff); font-weight: 600; }
+.conn { border: 1px solid var(--line); border-left: 4px solid var(--tc); border-radius: 8px; padding: 8px 11px; margin-bottom: 8px; cursor: pointer; transition: background .12s; }
+.conn:hover { background: #f7f8fc; }
+.conn-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 14px; }
+.conn-theme { font-size: 11px; font-weight: 700; color: var(--tc); white-space: nowrap; }
+.theme-row { border-left: 4px solid var(--tc); background: #fafbfd; border-radius: 6px; padding: 7px 10px; margin-bottom: 6px; cursor: pointer; }
+.theme-row:hover, .theme-row.on { background: color-mix(in srgb, var(--tc) 10%, #fff); }
+#map.web .xlink { stroke-dasharray: none; opacity: .35; stroke-width: 2.2; }
+#map.web .xlink.hot { opacity: .95; stroke-width: 3.6; }
+#map.web .xlink.off { opacity: 0; }
