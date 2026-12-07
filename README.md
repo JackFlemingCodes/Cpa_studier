@@ -33,3 +33,7 @@ To host it free on GitHub Pages: **Settings → Pages → Deploy from branch →
 All REG content lives in `js/reg-data.js` and practice questions in `js/reg-mcq.js` (areas → topics → `key`, `example`, `questions`, `traps`). Add a topic to an area's `topics` array and it appears on the map automatically.
 
 > **Note:** Tax dollar amounts and phase-outs change every year, and new law becomes testable six months after it takes effect. Check figures against the current [AICPA CPA Exam Blueprints](https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam) for your testing window. This project is not affiliated with Becker, the AICPA or NASBA.
+
+## Updating the site
+
+Every page loads its CSS and JS with a version tag (for example `js/practice.js?v=20261206c`). When you change any CSS or JS file, bump the tag in **all three** HTML files. Otherwise browsers may keep using cached old files alongside the new HTML, which can break a page.
